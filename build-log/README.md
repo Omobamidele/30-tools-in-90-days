@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-11-28](2026/11/2026-11-28.md): Light Saturday, daily job scan, Discord greetings, Clay Club Ibadan session day
 - [2026-11-27](2026/11/2026-11-27.md): Weekend events carousel for Nov 28 – Dec 5 posted, post check-in, Clay Club Ibadan final reminder, Discord and Telegram roles
 - [2026-11-26](2026/11/2026-11-26.md): Weekend events list for Nov 28 – Dec 6, skills post check-in, Discord drafts and Telegram roles
 - [2026-11-25](2026/11/2026-11-25.md): Builder's Desk 2027 GTM skills kit from 113 job listings, Wednesday post drafts, post check-in, Clay Club Ibadan venue clips
