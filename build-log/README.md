@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-11-29](2026/11/2026-11-29.md): Quiet Sunday, daily job scan (8 roles), Discord community greeting and week set-up post
 - [2026-11-28](2026/11/2026-11-28.md): Light Saturday, daily job scan, Discord greetings, Clay Club Ibadan session day
 - [2026-11-27](2026/11/2026-11-27.md): Weekend events carousel for Nov 28 – Dec 5 posted, post check-in, Clay Club Ibadan final reminder, Discord and Telegram roles
 - [2026-11-26](2026/11/2026-11-26.md): Weekend events list for Nov 28 – Dec 6, skills post check-in, Discord drafts and Telegram roles
