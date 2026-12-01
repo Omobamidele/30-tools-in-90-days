@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-01](2026/12/2026-12-01.md): Quiet check-in day, post performance check-in, no tool changes
 - [2026-11-30](2026/11/2026-11-30.md): Jobs and Discord routines handed over to a separate assistant, 204 roles sent for sorting, post check-in (followers 6,376)
 - [2026-11-29](2026/11/2026-11-29.md): Quiet Sunday, daily job scan (8 roles), Discord community greeting and week set-up post
 - [2026-11-28](2026/11/2026-11-28.md): Light Saturday, daily job scan, Discord greetings, Clay Club Ibadan session day
