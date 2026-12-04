@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-04](2026/12/2026-12-04.md): Clay Club Ibadan recap post (14 comments in the first hour), post check-in (followers 6,437), no tool changes
 - [2026-12-03](2026/12/2026-12-03.md): Weekend events research for the Dec 5 carousel, post check-in (followers 6,417), no tool changes
 - [2026-12-02](2026/12/2026-12-02.md): Builder's Desk Week 17 Deliverability Pre-Flight kit and post draft, post check-in (followers 6,412), no tool changes
 - [2026-12-01](2026/12/2026-12-01.md): Quiet check-in day, post performance check-in, no tool changes
