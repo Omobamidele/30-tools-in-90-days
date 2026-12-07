@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-07](2026/12/2026-12-07.md): Personal reintroduction post on LinkedIn, post performance check-in, no new tool build work
 - [2026-12-06](2026/12/2026-12-06.md): Quiet Sunday, rest and planning, no tool, tracker or post changes
 - [2026-12-05](2026/12/2026-12-05.md): Deal to Invoice portfolio build (HubSpot to Stripe billing with checks, Slack alerts and nightly reconcile), no 30 Tools tracker changes
 - [2026-12-04](2026/12/2026-12-04.md): Clay Club Ibadan recap post (14 comments in the first hour), post check-in (followers 6,437), no tool changes
