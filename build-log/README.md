@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-08](2026/12/2026-12-08.md): Post check-in (reintroduction post at 105 reactions, followers 6,534), new creator engagement list, Discord welcomes, no tool changes
 - [2026-12-07](2026/12/2026-12-07.md): Personal reintroduction post on LinkedIn, post performance check-in, no new tool build work
 - [2026-12-06](2026/12/2026-12-06.md): Quiet Sunday, rest and planning, no tool, tracker or post changes
 - [2026-12-05](2026/12/2026-12-05.md): Deal to Invoice portfolio build (HubSpot to Stripe billing with checks, Slack alerts and nightly reconcile), no 30 Tools tracker changes
