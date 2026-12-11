@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-11](2026/12/2026-12-11.md): Weekend events carousel reworked for worldwide followers and posted, daily post check-in
 - [2026-12-10](2026/12/2026-12-10.md): Weekend events research for Dec 11–20, post check-in on the portfolio hack post
 - [2026-12-09](2026/12/2026-12-09.md): Builder's Desk Week 18 "Pull This First" kit and post draft, GTM portfolio post, post performance check-in
 - [2026-12-08](2026/12/2026-12-08.md): Post check-in (reintroduction post at 105 reactions, followers 6,534), new creator engagement list, Discord welcomes, no tool changes
