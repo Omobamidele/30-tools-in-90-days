@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-15](2026/12/2026-12-15.md): Day-one check-in on the remote career story post (best post so far), planned next posts, no tool changes
 - [2026-12-14](2026/12/2026-12-14.md): Remote career story post on LinkedIn, planned build posts (Deal to Invoice, domain audit tool, Clay flow), no tool changes
 - [2026-12-13](2026/12/2026-12-13.md): Rest day, no new build work
 - [2026-12-12](2026/12/2026-12-12.md): Portfolio mockup rebuilt to follow a Maven portfolio lesson (v4, placeholder figures), decided to learn Python from zero
