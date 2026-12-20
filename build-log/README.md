@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-20](2026/12/2026-12-20.md): Quiet Sunday, rest and Go To Growth Circle community check-in prep, no tool or tracker changes
 - [2026-12-19](2026/12/2026-12-19.md): Go To Growth Circle Saturday live session and slide deck polish, no tool or tracker changes
 - [2026-12-18](2026/12/2026-12-18.md): Weekend GTM events carousel posted, full check-in on Builder's Desk Week 19 post, no tool changes
 - [2026-12-17](2026/12/2026-12-17.md): Builder's Desk Week 19 kit pushed to its repo, one-day check-in on the cold calling to GTM Engineer post, no tool changes
