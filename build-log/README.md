@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-23](2026/12/2026-12-23.md): Builder's Desk Week 20 GTM Stack Audit Kit and post draft, two-day check-in on the milestone post (529 impressions, 39 reactions, followers 6,975), no tool or tracker changes
 - [2026-12-22](2026/12/2026-12-22.md): One-day check-in on the milestone post (461 impressions, 37 reactions, followers 6,963), comment replies, no tool or tracker changes
 - [2026-12-21](2026/12/2026-12-21.md): Personal milestone post on LinkedIn, full check-in on the Dec 18 events carousel (followers 6,947), no tool or tracker changes
 - [2026-12-20](2026/12/2026-12-20.md): Quiet Sunday, rest and Go To Growth Circle community check-in prep, no tool or tracker changes
