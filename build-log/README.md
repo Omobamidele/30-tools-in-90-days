@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-28](2026/12/2026-12-28.md): Quiet day, check-in on my Christmas Day post (236 impressions, 16 reactions, followers 7,025), no tool or tracker changes
 - [2026-12-27](2026/12/2026-12-27.md): Researched 20 LinkedIn creators in my niche with real posting times in WAT and a comment angle for each, no tool or tracker changes
 - [2026-12-26](2026/12/2026-12-26.md): Edited my cold email Instagram video (split-screen cut with subtitles plus a restyled cut), no tool or tracker changes
 - [2026-12-25](2026/12/2026-12-25.md): Light Christmas Day, one-day check-in on the Builder's Desk Christmas Eve carousel (373 impressions, followers 7,017), Christmas post and comment drafts, no tool or tracker changes
