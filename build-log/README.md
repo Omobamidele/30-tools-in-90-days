@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2026-12-30](2026/12/2026-12-30.md): Builder's Desk Week 21 prep, two New Year's Eve drafts (2027 Pipeline Math Kit and 48 free GTM tools for 2027), post check-in (followers 7,031), no tool or tracker changes
 - [2026-12-29](2026/12/2026-12-29.md): Quiet day, post performance check-in, no tool build
 - [2026-12-28](2026/12/2026-12-28.md): Quiet day, check-in on my Christmas Day post (236 impressions, 16 reactions, followers 7,025), no tool or tracker changes
 - [2026-12-27](2026/12/2026-12-27.md): Researched 20 LinkedIn creators in my niche with real posting times in WAT and a comment angle for each, no tool or tracker changes
