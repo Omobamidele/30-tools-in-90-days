@@ -2,6 +2,7 @@
 
 Short daily notes on what I actually worked on in the Field Lab.
 
+- [2027-01-01](2027/01/2027-01-01.md): New Year's Day, quiet day, Discord greeting draft, job scrape with no matches, post check-in (followers 7,041), no tool or tracker changes
 - [2026-12-31](2026/12/2026-12-31.md): New Year's Eve, Upwork overview drafts and blurred portfolio pack, New Year weekend events research and carousel draft, post check-in (followers 7,033), no tool or tracker changes
 - [2026-12-30](2026/12/2026-12-30.md): Builder's Desk Week 21 prep, two New Year's Eve drafts (2027 Pipeline Math Kit and 48 free GTM tools for 2027), post check-in (followers 7,031), no tool or tracker changes
 - [2026-12-29](2026/12/2026-12-29.md): Quiet day, post performance check-in, no tool build
